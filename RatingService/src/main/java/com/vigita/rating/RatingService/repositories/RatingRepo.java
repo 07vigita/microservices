@@ -1,0 +1,12 @@
+package com.vigita.rating.RatingService.repositories;
+
+import com.vigita.rating.RatingService.entities.Rating;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface RatingRepo extends JpaRepository<Rating,Long> {
+
+    List<Rating> findByUserId(Long userId);
+    List<Rating> findByHotelId(Long hotelId);
+}
